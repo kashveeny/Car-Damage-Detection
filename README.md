@@ -4,8 +4,6 @@ Detects damage on car photos and reports, for each damage, a **bounding box**, t
 
 The project compares transfer learning strategies (frozen backbone vs full fine-tuning), tests class-balancing augmentation for the rare damage types, and adds a severity step built from classical OpenCV techniques.
 
-![Example output](results/example_output.png)
-
 ## How it works
 
 1. **Data.** The CarDD COCO annotations are converted to YOLO format. All of CarDD is used: 2,816 train, 810 val and 374 test images (6,211 / 1,744 / 785 damage boxes).
