@@ -1,0 +1,7 @@
+Dataset/
+cardd_yolo/
+cardd_runs/
+runs/
+*.cache
+__pycache__/
+.ipynb_checkpoints/

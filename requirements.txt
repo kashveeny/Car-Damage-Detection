@@ -1,0 +1,7 @@
+ultralytics
+opencv-python
+pandas
+matplotlib
+ipykernel
+ipython
+# PyTorch: for GPU training install the CUDA build from https://pytorch.org/get-started/locally/
