@@ -2,7 +2,7 @@
 
 Detects damage on car photos and reports, for each damage, a **bounding box**, the **damage type** (dent, scratch, crack, glass shatter, lamp broken, tire flat) and an **estimated severity** (minor / moderate / severe).
 
-The project compares transfer learning strategies (frozen backbone vs full fine-tuning), tests class-balancing augmentation for the rare damage types, and adds a severity step built from classical OpenCV techniques. It is a Computer Vision course project, based on the idea of [ReverendBayes/YOLO11m-Car-Damage-Detector](https://github.com/ReverendBayes/YOLO11m-Car-Damage-Detector) but trained on a different dataset (CarDD) with a different pipeline.
+The project compares transfer learning strategies (frozen backbone vs full fine-tuning), tests class-balancing augmentation for the rare damage types, and adds a severity step built from classical OpenCV techniques.
 
 ![Example output](results/example_output.png)
 
