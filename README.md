@@ -99,8 +99,6 @@ requirements.txt
 
 The dataset and the training runs are not included.
 
-## Credits
+## Disclaimer
 
-- **CarDD dataset:** Wang, Li and Wu, *CarDD: A New Dataset for Vision-based Car Damage Detection* (IEEE Transactions on Intelligent Transportation Systems). See the [dataset page](https://cardd-ustc.github.io/) for its terms of use.
-- **Ultralytics YOLO11** (AGPL-3.0), used for training and inference.
-- Idea and starting point: [ReverendBayes/YOLO11m-Car-Damage-Detector](https://github.com/ReverendBayes/YOLO11m-Car-Damage-Detector).
+This project was created for an assignment for our Computer Vision Assignment.
